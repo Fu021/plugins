@@ -18,11 +18,11 @@
   "submittedAt": "2026-11-27T11:03:13Z",
   "submittedBy": "Fu021",
   "publishedAt": "2026-11-27T12:04:40Z",
-  "reviewedAt": "2026-12-06T15:18:00Z",
+  "reviewedAt": "2026-12-12T20:15:00Z",
   "review": {
     "status": "passed",
     "score": 4,
-    "reviewUrl": "https://github.com/getpaseo/plugins/pull/4678",
+    "reviewUrl": "https://github.com/getpaseo/plugins/pull/5466",
     "platforms": [
       "desktop",
       "web",
@@ -37,7 +37,7 @@
       },
       {
         "id": "dependencies",
-        "summary": "Bundled dependencies and their lock entries are unchanged."
+        "summary": "Bundled dependencies and their lock entries are unchanged from 0.1.13."
       },
       {
         "id": "build",
@@ -45,11 +45,11 @@
       },
       {
         "id": "renderer-continuity",
-        "summary": "Both compiled renderers match the previous approved release byte for byte."
+        "summary": "Both compiled WASM renderers match the previous approved release byte for byte."
       },
       {
         "id": "citations",
-        "summary": "Codex file citations become escaped links that open through the existing file viewer."
+        "summary": "0.1.13 to 0.1.14 only escapes block markers at the start of table cells so they render as inline text."
       }
     ],
     "capabilities": [
