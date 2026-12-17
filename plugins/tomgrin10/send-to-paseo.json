@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "send-to-paseo",
-    "version": "2.7.0",
-    "resolved": "https://registry.npmjs.org/send-to-paseo/-/send-to-paseo-2.7.0.tgz",
-    "integrity": "sha512-+PCnFL9Kh1ayTbdFhaOY5OcxXjkrRBDqB17sJXA7xFfhC4cBEvDWtY0JF43XTdoKSXy1dCk/R+h4QpPeTYcYBg=="
+    "version": "2.7.2",
+    "resolved": "https://registry.npmjs.org/send-to-paseo/-/send-to-paseo-2.7.2.tgz",
+    "integrity": "sha512-vy2LffGD9ynRl3a7PX6mkP3O17Is2F4pq0j3jjgygnR+0w3XfyHONxO5ImiqICC7pFIyKCLiE/+dFrA1bnR7hQ=="
   },
   "repository": {
     "url": "https://github.com/tomgrin10/send-to-paseo/tree/HEAD/plugin",
-    "commit": "f1781be906d6d1904058280f4213a4e98e03a2cf"
+    "commit": "58150e2ad12723eb68dfa645364366cc9bc2eeb4"
   },
   "categories": [
     "git"
@@ -17,63 +17,5 @@
   "submittedAt": "2026-09-10T00:00:00Z",
   "submittedBy": "tomgrin10",
   "publishedAt": "2026-09-10T00:00:00Z",
-  "reviewedAt": "2026-12-03T14:20:00Z",
-  "review": {
-    "status": "passed",
-    "score": 4,
-    "reviewUrl": "https://github.com/getpaseo/plugins/pull/4665",
-    "platforms": [
-      "desktop",
-      "web",
-      "ios",
-      "android"
-    ],
-    "notes": [],
-    "passed": [
-      {
-        "id": "integrity",
-        "summary": "The 2.7.0 npm tarball matches the registry SHA-512 pin and npm metadata."
-      },
-      {
-        "id": "dependencies",
-        "summary": "The package has no production dependencies or install commands."
-      },
-      {
-        "id": "obfuscation",
-        "summary": "All shipped code is readable TypeScript or plain JavaScript."
-      },
-      {
-        "id": "changes",
-        "summary": "Failed sends appear in Follow-up when the local daemon acknowledges the alert."
-      }
-    ],
-    "capabilities": [
-      {
-        "id": "cap.network",
-        "label": "Local HTTP bridge",
-        "summary": "Runs a token-protected HTTP bridge on 127.0.0.1 for the browser extension, and can forward to other Paseo machines you add over HTTPS.",
-        "details": "server/bridge.ts; additional machines use connection codes stored in the plugin's settings file."
-      },
-      {
-        "id": "cap.agents",
-        "label": "Agents and workspaces",
-        "summary": "Creates workspaces and agents, or messages an existing agent, when the paired extension sends a pull request."
-      },
-      {
-        "id": "cap.subprocesses",
-        "label": "Local commands",
-        "summary": "Runs git and the GitHub CLI to read pull request details, and tailscale serve when you choose Enable private access."
-      },
-      {
-        "id": "cap.credentials",
-        "label": "Credentials",
-        "summary": "Reads the daemon password, when one is set, to open its own daemon connection, and stores pairing tokens with owner-only permissions."
-      },
-      {
-        "id": "cap.plugin-rpc",
-        "label": "Follow-up alerts",
-        "summary": "Shares the latest failed send’s pull request label and error with Follow-up through the daemon."
-      }
-    ]
-  }
+  "reviewedAt": "2026-12-17T21:53:50Z"
 }
